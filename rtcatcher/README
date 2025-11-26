@@ -1,0 +1,15 @@
+Requirements
+	. g++4.1
+	. libstdc++6
+	. liballegro4.2
+	. liballegro4.2-dev
+
+This game was developed on old versions of Ubuntu (probably < 9.04). Some libraries
+that came along with the OS might be updated by now, which might cause compilation
+fail. Package names are usually displayed on the error messages. Just install them
+and you might be fine ;).
+
+
+RTCatcher was developed by:
+. Roberto Carraretto
+. Thiago Fassina
